@@ -1,0 +1,14 @@
+TileMapLayer
+Control
+Label
+ProgressBar
+CanvasLayer
+CollisionShape2D
+Area2D
+ConfirmationDialog
+Camera2D
+TileMap
+Sprite2D
+AnimatableBody2D
+StaticBody2D
+AnimatedSprite2D

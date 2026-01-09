@@ -1,0 +1,185 @@
+[gd_scene load_steps=19 format=3 uid="uid://2awgrb6paglg"]
+
+[ext_resource type="Texture2D" uid="uid://cks4w2p3r5m1u" path="res://Tilemap/tilemap (Edited).png" id="1_3vyb7"]
+
+[sub_resource type="GDScript" id="GDScript_3vyb7"]
+script/source = "extends CharacterBody2D
+const s=200
+var dir=\"none\"
+func _physics_process(delta):
+	playermov(delta)
+func playermov(delta):
+	if Input.is_action_pressed(\"ui_right\"):
+		dir=\"right\"
+		velocity.x=s
+		velocity.y=0
+		anim(1)
+	elif Input.is_action_pressed(\"ui_left\"):
+		dir=\"left\"
+		velocity.x=-s
+		velocity.y=0
+		anim(2)
+	elif Input.is_action_pressed(\"ui_down\"):
+		dir=\"down\"
+		velocity.y=s
+		velocity.x=0
+		anim(4)
+	elif Input.is_action_pressed(\"ui_up\"):
+		dir=\"up\"
+		velocity.y=-s
+		velocity.x=0
+		anim(3)
+	else :
+		velocity.x=0
+		velocity.y=0
+		$AnimatedSprite2D.play(\"front\")
+	move_and_slide()
+func anim(mov):
+	var d=dir
+	var ani=$AnimatedSprite2D
+	var dict={1:\"right\",2:\"left\",3:\"back\",4:\"front\"}
+	ani.play(dict[mov])
+"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(33, 104, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhqgy"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(33, 120, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqkch"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(33, 136, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qlg0r"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(17, 104, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tuyoq"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(17, 120, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjrip"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(17, 136, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_smehm"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(17, 104, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v2ag"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(49, 104, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jej6c"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(49, 120, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1ej7"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(49, 136, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ur7pv"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(1, 104, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4r1p"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(1, 120, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2wvv"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(1, 136, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d2wvv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2els")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhqgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqkch")
+}],
+"loop": true,
+"name": &"back",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qlg0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tuyoq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjrip")
+}],
+"loop": true,
+"name": &"front",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_smehm")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v2ag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jej6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1ej7")
+}],
+"loop": true,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ur7pv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4r1p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2wvv")
+}],
+"loop": true,
+"name": &"right",
+"speed": 5.0
+}]
+
+[sub_resource type="GDScript" id="GDScript_3v2ag"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jej6c"]
+radius = 60.207973
+
+[node name="player" type="CharacterBody2D"]
+position = Vector2(1145, 193)
+script = SubResource("GDScript_3vyb7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(9, 1)
+scale = Vector2(-13.260986, 12.09967)
+sprite_frames = SubResource("SpriteFrames_d2wvv")
+animation = &"right"
+frame_progress = 0.06686049
+script = SubResource("GDScript_3v2ag")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-5, -12)
+shape = SubResource("CircleShape2D_jej6c")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(34, -11)
