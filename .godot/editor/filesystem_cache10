@@ -1,22 +1,24 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1767956241
-icon.svg::CompressedTexture2D::6294669123490403731::1767861319::1767861399::1::::<><><>0<>0<>d82151298777f68b919b71249b408ceb<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-::res://scenes/::1767956120
-hotel.tscn::PackedScene::815551412549767471::1767956120::0::1::::<><><>0<>0<><>::uid://2awgrb6paglg::::res://scenes/player.tscn<>uid://dc16t3r28br6q::::res://scenes/receptionist.tscn<>uid://dkhbjpqjm1g5j::::res://scenes/hud.gd
-hud.gd::GDScript::7875678733869063501::1767954327::0::1::::<>Control<><>0<>0<><>::
-player.tscn::PackedScene::1896446162701473316::1767904528::0::1::::<><><>0<>0<><>::uid://cks4w2p3r5m1u::::res://Tilemap/tilemap (Edited).png
-receptionist.gd::GDScript::6937973449067787100::1767947149::0::1::::<>Area2D<><>0<>0<><>::
-receptionist.tscn::PackedScene::7355231215007270186::1767948811::0::1::::<><><>0<>0<><>::uid://c532n54rv5efc::::res://scenes/receptionist.gd<>uid://bxyxqnt233wgo::::res://scenes/receptionist_area.gd
-receptionist_area.gd::GDScript::4051734930421523314::1767954145::0::1::::<>Area2D<><>0<>0<><>::
-::res://scripts/::1767954118
-player.gd::GDScript::3832406360248941140::1767954118::0::1::::<>CharacterBody2D<><>0<>0<><>::
-player_stats.gd::GDScript::7128502575174916421::1767954118::0::1::::<>Node<><>0<>0<><>::
-::res://Sprites/::1767897319
-::res://Tilemap/::1767902255
-bank.jpg::CompressedTexture2D::1650194900711111245::1767897948::1767897949::1::::<><><>0<>0<>e3584aa2499762b6d46a1495b590f072<>res://.godot/imported/bank.jpg-af1f405cc043c91fd54cff27562bace6.ctex::
-Gemini_Generated_Image_26cvf626cvf626cv.png::CompressedTexture2D::1045682004620094850::1767901786::1767901788::1::::<><><>0<>0<>fcc536913a0e4e599d69d6ea5c059ee6<>res://.godot/imported/Gemini_Generated_Image_26cvf626cvf626cv.png-d4caa02e8261a37dd97f853aeef2b4b5.ctex::
-house.jpg::CompressedTexture2D::983559284718691917::1767897951::1767897951::1::::<><><>0<>0<>0e185f6f823b4b991462290878c91464<>res://.godot/imported/house.jpg-6c80f5d11bf5af74c6c2d4cfb910cf34.ctex::
-road3.jpeg::CompressedTexture2D::8989497966513890055::1767899534::1767899535::1::::<><><>0<>0<>a649a2dde6ec9dc584290eb4e201dac2<>res://.godot/imported/road3.jpeg-c7c22616f04262e1ab2d3f3cfc6565a1.ctex::
-road.jpg::CompressedTexture2D::6181169439959238690::1767898810::1767898811::1::::<><><>0<>0<>d3627f0c0ac9ac547b77ab939bccadc8<>res://.godot/imported/road.jpg-56296716268f42258424fa486088ab38.ctex::
-tilemap (Edited).png::CompressedTexture2D::5513690126194360696::1767902254::1767902255::1::::<><><>0<>0<>ba7c49966655925338754269e7a82876<>res://.godot/imported/tilemap (Edited).png-3c965b69049b1676860862728e6cc285.ctex::
-tilemap.png::CompressedTexture2D::360320192374600153::1767897953::1767897954::1::::<><><>0<>0<>ae2d060c3f2cf8ed6d2d701301844edb<>res://.godot/imported/tilemap.png-c9e85db618230a9b952e774ad1622a74.ctex::
+::res://::1768021061
+icon.svg::CompressedTexture2D::6294669123490403731::1767968630::1767968630::1::::<><><>0<>0<>d82151298777f68b919b71249b408ceb<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://scenes/::1768021112
+hotel.tscn::PackedScene::815551412549767471::1768021112::0::1::::<><><>0<>0<><>::uid://o5sh2xvrw58i::::res://Tilemap/Gemini_Generated_Image_26cvf626cvf626cv.png<>uid://2awgrb6paglg::::res://scenes/player.tscn<>uid://dc16t3r28br6q::::res://scenes/receptionist.tscn<>uid://dkhbjpqjm1g5j::::res://scenes/hud.gd
+hud.gd::GDScript::7875678733869063501::1767968630::0::1::::<>Control<><>0<>0<><>::
+player.tscn::PackedScene::1896446162701473316::1767968630::0::1::::<><><>0<>0<><>::uid://cks4w2p3r5m1u::::res://Tilemap/tilemap (Edited).png
+receptionist.gd::GDScript::6937973449067787100::1767968630::0::1::::<>Area2D<><>0<>0<><>::
+receptionist.tscn::PackedScene::7355231215007270186::1767968630::0::1::::<><><>0<>0<><>::uid://c532n54rv5efc::::res://scenes/receptionist.gd<>uid://bxyxqnt233wgo::::res://scenes/receptionist_area.gd
+receptionist_area.gd::GDScript::4051734930421523314::1767968630::0::1::::<>Area2D<><>0<>0<><>::
+::res://scripts/::1768021112
+player.gd::GDScript::3832406360248941140::1768021112::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player_stats.gd::GDScript::7128502575174916421::1767968630::0::1::::<>Node<><>0<>0<><>::
+::res://Tilemap/::1768021211
+bank.jpg::CompressedTexture2D::1650194900711111245::1767968630::1767968630::1::::<><><>0<>0<>e3584aa2499762b6d46a1495b590f072<>res://.godot/imported/bank.jpg-af1f405cc043c91fd54cff27562bace6.ctex::
+download.png::CompressedTexture2D::205446903089140817::1768020915::1768021214::1::::<><><>0<>0<>db4118896166fa0e625160283e1bcaab<>res://.godot/imported/download.png-6e82bda15f72eae51a32f31319f299cd.ctex::
+Gemini_Generated_Image_26cvf626cvf626cv.png::CompressedTexture2D::1045682004620094850::1767968630::1767968630::1::::<><><>0<>0<>fcc536913a0e4e599d69d6ea5c059ee6<>res://.godot/imported/Gemini_Generated_Image_26cvf626cvf626cv.png-d4caa02e8261a37dd97f853aeef2b4b5.ctex::
+house.jpg::CompressedTexture2D::983559284718691917::1767968630::1767968630::1::::<><><>0<>0<>0e185f6f823b4b991462290878c91464<>res://.godot/imported/house.jpg-6c80f5d11bf5af74c6c2d4cfb910cf34.ctex::
+road3.jpeg::CompressedTexture2D::8989497966513890055::1767968630::1767968630::1::::<><><>0<>0<>a649a2dde6ec9dc584290eb4e201dac2<>res://.godot/imported/road3.jpeg-c7c22616f04262e1ab2d3f3cfc6565a1.ctex::
+road.jpg::CompressedTexture2D::6181169439959238690::1767968630::1767968630::1::::<><><>0<>0<>d3627f0c0ac9ac547b77ab939bccadc8<>res://.godot/imported/road.jpg-56296716268f42258424fa486088ab38.ctex::
+sprite1.png::CompressedTexture2D::8755149341852926917::1768020915::1768021214::1::::<><><>0<>0<>fd84a062246148ca15e8ac212079f36f<>res://.godot/imported/sprite1.png-be395d7dc83935d9b75a8af4342ff5af.ctex::
+sprite3.png::CompressedTexture2D::8600228826918590349::1768020915::1768021214::1::::<><><>0<>0<>4b3ddf3942ebb264e20122d54007ada8<>res://.godot/imported/sprite3.png-41a247a523fb59f79083bfd4ac35c269.ctex::
+tilemap (Edited).png::CompressedTexture2D::5513690126194360696::1767968630::1767968630::1::::<><><>0<>0<>ba7c49966655925338754269e7a82876<>res://.godot/imported/tilemap (Edited).png-3c965b69049b1676860862728e6cc285.ctex::
+tilemap.png::CompressedTexture2D::360320192374600153::1767968630::1767968630::1::::<><><>0<>0<>ae2d060c3f2cf8ed6d2d701301844edb<>res://.godot/imported/tilemap.png-c9e85db618230a9b952e774ad1622a74.ctex::

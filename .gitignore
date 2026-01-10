@@ -1,1 +1,3 @@
-.godot/, export_presets.cfg, *.tmp
+.godot/
+export_presets.cfg
+*.tmp
